@@ -1,0 +1,8 @@
+https://github.com/Rishabh-creator601/Books/blob/master/Mix-Uncategorized/Building%20Python%20Web%20APIs%20with%20FastAPI.pdf
+
+python -m venv .venv (virtual environment important)
+pip install fastapi
+pip install uvicorn (server)
+pip install python-dotenv
+pip install -r requirements.txt
+uvicorn main:app --reload (--port 8000)(optional)
